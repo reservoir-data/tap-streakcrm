@@ -9,7 +9,7 @@
             "type": "debugpy",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "program": "tap_streakcrm",
+            "program": "src/tap_streakcrm",
             "justMyCode": false,
             "args": [
                 "--config",
